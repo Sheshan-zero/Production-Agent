@@ -1,0 +1,26 @@
+stateDiagram-v2
+    [*] --> Idle : Waiting for input
+    Idle --> SpellCorrection : User sends message
+    SpellCorrection --> SentimentAnalysis : Corrected Text
+    SentimentAnalysis --> IntentMatching : Sentiment Score & Text
+    
+    IntentMatching --> ConfidenceCheck : Generate Cosine Similarity
+    
+    state ConfidenceCheck {
+        direction LR
+        ValidMatch : Score >= 15%
+        InvalidMatch : Score < 15%
+    }
+    
+    ConfidenceCheck --> ValidMatch
+    ConfidenceCheck --> InvalidMatch
+    
+    ValidMatch --> AddEmpathyPrefix : If Sentiment == Negative
+    ValidMatch --> LogToDatabase : If Sentiment == Neutral/Positive
+    AddEmpathyPrefix --> LogToDatabase
+    
+    InvalidMatch --> DefaultFallbackResponse : Return "Unknown" intent
+    DefaultFallbackResponse --> LogToDatabase
+    
+    LogToDatabase --> ReturnResponse : Send to API
+    ReturnResponse --> Idle : Await next message

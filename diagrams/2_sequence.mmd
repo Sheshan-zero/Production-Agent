@@ -1,0 +1,24 @@
+sequenceDiagram
+    actor User
+    participant UI as Web Interface
+    participant API as Flask Server
+    participant Core as Chatbot Engine
+    participant DB as SQLite Database
+    
+    User->>UI: Types message & hits Send
+    UI->>UI: Show "Typing..." animation
+    UI->>API: POST /chat {message}
+    API->>Core: respond(user_message)
+    
+    activate Core
+    Core->>Core: 1. Spell Check
+    Core->>Core: 2. Analyze Sentiment
+    Core->>Core: 3. NLP Process & TF-IDF Match
+    Core->>DB: log_conversation(...)
+    DB-->>Core: Success
+    Core-->>API: Response, Intent, Confidence, Sentiment
+    deactivate Core
+    
+    API-->>UI: JSON Payload
+    UI->>UI: Remove typing animation
+    UI->>User: Render Chatbot Message Bubble

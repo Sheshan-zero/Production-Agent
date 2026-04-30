@@ -1,0 +1,28 @@
+graph TD
+    subgraph Presentation Tier
+        UI[User Web Browser]
+        JS[JavaScript / Fetch API]
+        UI <--> JS
+    end
+
+    subgraph Application Tier
+        API[Flask Server Endpoint: /chat]
+        Engine[Chatbot Core Engine]
+        NLP[NLP & Pre-processing]
+        TF[TF-IDF Engine]
+        SA[Sentiment Analyser]
+        
+        API <--> Engine
+        Engine --> NLP
+        Engine --> TF
+        Engine --> SA
+    end
+
+    subgraph Data Tier
+        DB[(SQLite Database)]
+        KB[(kb.json)]
+    end
+
+    JS <-->|HTTP POST JSON| API
+    Engine --> DB
+    TF <--> KB

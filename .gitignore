@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+chatbot.db
+build/
+dist/
+*.spec
+.env

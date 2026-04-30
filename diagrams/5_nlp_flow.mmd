@@ -1,0 +1,12 @@
+flowchart TD
+    A[Raw User Input] --> B[Lowercase Text]
+    B --> C[Remove Punctuation & Special Chars]
+    C --> D[Tokenization <br> Split into array of words]
+    D --> E{Is word a <br>Stopword?}
+    
+    E -- Yes --> F[Discard Word]
+    E -- No --> G[Apply Stemming]
+    
+    G --> H[Check Suffix Map <br> e.g. -ing, -ly, -ed]
+    H --> I[Strip Suffix / Replace]
+    I --> J[Final Processed Tokens List]

@@ -1,0 +1,47 @@
+classDiagram
+    class Chatbot {
+        +String session_id
+        +respond(user_input) Tuple
+        +learn(user_input) void
+    }
+    class DatabaseManager {
+        +Connection conn
+        +log_conversation() Int
+        +update_intent_stats() void
+        +save_feedback() void
+    }
+    class KnowledgeBase {
+        +String filepath
+        +Dict data
+        +load() Dict
+        +save() void
+        +add_intent(tag, pattern, response) void
+    }
+    class NLPProcessor {
+        +Set STOPWORDS
+        +clean(text) List
+        +remove_stopwords(tokens) List
+        +stem(word) String
+        +process(text) List
+    }
+    class TFIDFEngine {
+        +Dict vocab
+        +Dict idf
+        +List tfidf_matrix
+        +fit(kb) void
+        +get_intent(input) Tuple
+    }
+    class SentimentAnalyser {
+        +analyse(text) Tuple
+    }
+    class SpellChecker {
+        +correct(text) String
+    }
+
+    Chatbot --> DatabaseManager
+    Chatbot --> KnowledgeBase
+    Chatbot --> NLPProcessor
+    Chatbot --> TFIDFEngine
+    Chatbot --> SentimentAnalyser
+    Chatbot --> SpellChecker
+    TFIDFEngine --> NLPProcessor

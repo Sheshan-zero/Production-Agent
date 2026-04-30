@@ -1,0 +1,19 @@
+flowchart TD
+    A[Processed User Tokens] --> B[Generate User TF-IDF Vector]
+    B --> C[Initialize Best Score = 0]
+    C --> D[Loop through KB Pattern Vectors]
+    
+    D --> E[Compute Cosine Similarity <br> User Vector & Pattern Vector]
+    E --> F{Is Similarity > <br> Best Score?}
+    
+    F -- Yes --> G[Update Best Score <br> & Best Intent]
+    F -- No --> H[Continue to next pattern]
+    
+    G --> H
+    H --> I{All patterns checked?}
+    I -- No --> D
+    
+    I -- Yes --> J{Best Score >= <br> Threshold 0.15?}
+    
+    J -- Yes --> K[Return Intent Data & Score]
+    J -- No --> L[Return Unknown/None & Score 0]

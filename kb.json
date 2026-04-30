@@ -1,0 +1,195 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hello", "hi", "hey", "good morning", "good afternoon",
+                "good evening", "greetings", "howdy", "what's up", "yo",
+                "is anyone there", "hello there", "hi bot", "hiya", "hiya there",
+                "anyone around", "start chat", "hey there", "good day"
+            ],
+            "responses": [
+                "Hello! Welcome to SmartPlast Production Support. How can I assist you today?",
+                "Hi there! I'm the SmartPlast support assistant. What can I help you with?",
+                "Good day! Welcome to SmartPlast Manufacturing. What do you need help with?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye", "goodbye", "see you", "take care", "later",
+                "see ya", "good night", "thanks bye", "thank you bye",
+                "end chat", "quit", "exit", "I am leaving", "talk to you later",
+                "catch you later", "bye bye", "have a good one"
+            ],
+            "responses": [
+                "Goodbye! Thank you for contacting SmartPlast Support.",
+                "See you later! Don't hesitate to reach out if you need anything.",
+                "Take care! We're always here to help."
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thanks", "thank you", "appreciate it", "cheers",
+                "thanks a lot", "thank you so much", "many thanks",
+                "that helps a lot", "thanks for the help", "I appreciate your help",
+                "awesome thanks", "perfect thank you", "great thanks"
+            ],
+            "responses": [
+                "You're welcome! Is there anything else I can help with?",
+                "Happy to help! Let me know if you need anything else.",
+                "Anytime! Feel free to ask more questions."
+            ]
+        },
+        {
+            "tag": "products",
+            "patterns": [
+                "what do you make", "products", "plastic bottles", "containers",
+                "packaging", "catalogue", "items", "what do you sell",
+                "product range", "what do you manufacture", "product list",
+                "show me your products", "what items do you produce",
+                "do you sell bottles", "can I see the catalog", "list of goods",
+                "what type of plastic goods do you have", "do you make jars"
+            ],
+            "responses": [
+                "We manufacture a wide range of products:\n  - PET Plastic Bottles (250ml, 500ml, 1L, 2L)\n  - HDPE Food-Grade Containers (various sizes)\n  - Heavy-Duty Industrial Packaging\n  - Custom Moulded Plastic Components\n  - Shrink Wrap and Film Packaging\nWould you like details on any specific product?"
+            ]
+        },
+        {
+            "tag": "pricing",
+            "patterns": [
+                "price", "cost", "how much", "quote", "pricing", "bulk rate",
+                "rate card", "price list", "wholesale price", "per unit cost",
+                "what is the price", "give me a quote", "how much does it cost",
+                "is it expensive", "how much is a pallet", "send me the pricing",
+                "tell me the cost", "give me an estimate", "what are your rates"
+            ],
+            "responses": [
+                "Here are our standard bulk prices:\n  - 500ml PET Bottles: $0.08/unit (min order 5,000)\n  - 1L PET Bottles: $0.12/unit (min order 3,000)\n  - Food Containers: $0.15/unit (min order 2,000)\n  - Industrial Packaging: Custom quote required\nFor a detailed quote, please contact sales@smartplast.com."
+            ]
+        },
+        {
+            "tag": "order_tracking",
+            "patterns": [
+                "track order", "where is my order", "order status", "tracking",
+                "track my shipment", "order update", "check order",
+                "when will my order arrive", "order number", "tracking number",
+                "has my order shipped yet", "is my delivery on the way", "locate my package"
+            ],
+            "responses": [
+                "To track your order, I need your 6-digit Order ID (e.g., ORD-XXXXXX). You can also visit our tracking portal at https://smartplast.com/track."
+            ]
+        },
+        {
+            "tag": "delivery",
+            "patterns": [
+                "delivery time", "shipping", "how long", "freight", "dispatch",
+                "delivery options", "shipping cost", "express delivery",
+                "when will it arrive", "delivery schedule", "shipping methods",
+                "do you ship overseas", "international shipping", "how fast can you deliver",
+                "what are the shipping charges", "do you deliver on weekends"
+            ],
+            "responses": [
+                "Our delivery options:\n  - Standard Shipping: 3-5 business days ($50 flat rate)\n  - Express Shipping: 1-2 business days ($120 flat rate)\n  - Freight/Bulk Pallets: 7-10 business days (custom quote)\n  - International: 14-21 business days\nAll orders over $5,000 qualify for FREE standard shipping."
+            ]
+        },
+        {
+            "tag": "complaints",
+            "patterns": [
+                "complaint", "broken", "damaged", "defective", "wrong items",
+                "missing items", "quality issue", "not satisfied", "problem",
+                "faulty", "cracked", "leaking", "return", "refund",
+                "my order is completely ruined", "I want my money back", "terrible quality",
+                "half the bottles are smashed", "unacceptable"
+            ],
+            "responses": [
+                "I'm sorry to hear you're experiencing an issue. To process your complaint:\n  1. Please provide your Order ID\n  2. Describe the issue briefly\n  3. Email photos of damaged goods to support@smartplast.com\nOur quality team will respond within 24 hours."
+            ]
+        },
+        {
+            "tag": "materials",
+            "patterns": [
+                "what material", "PET", "HDPE", "polypropylene", "BPA free",
+                "food safe", "recyclable", "eco friendly", "biodegradable",
+                "plastic type", "material specification", "food grade",
+                "is this safe for drinking", "can I put food in this", "what is it made of",
+                "toxic free plastic", "do you use good plastic"
+            ],
+            "responses": [
+                "We use several industry-standard materials:\n  - PET (Polyethylene Terephthalate): Lightweight, clear, recyclable.\n  - HDPE (High-Density Polyethylene): Durable, chemical-resistant.\n  - PP (Polypropylene): Heat-resistant, food-safe.\nAll our food-contact products are BPA-free and FDA-approved."
+            ]
+        },
+        {
+            "tag": "custom_orders",
+            "patterns": [
+                "custom order", "bespoke", "custom design", "personalised",
+                "custom mould", "special order", "made to order", "OEM",
+                "private label", "custom packaging", "branded packaging",
+                "can you put my logo on it", "I need a unique shape", "build a new mold for me"
+            ],
+            "responses": [
+                "We offer full custom manufacturing services:\n  - Custom moulds and designs\n  - Private label / branded packaging\n  - Minimum order: 10,000 units for custom moulds\n  - Lead time: 4-6 weeks for new moulds\nContact our design team at custom@smartplast.com."
+            ]
+        },
+        {
+            "tag": "payment",
+            "patterns": [
+                "payment", "pay", "invoice", "payment methods", "bank transfer",
+                "credit card", "payment terms", "net 30", "how to pay",
+                "do you take paypal", "can I pay by card", "when is the invoice due",
+                "billing methods", "how do we settle the bill"
+            ],
+            "responses": [
+                "We accept the following payment methods:\n  - Bank Transfer (Wire/EFT)\n  - Credit/Debit Card (Visa, Mastercard)\n  - Purchase Orders (for approved accounts)\n  - Payment Terms: Net 30 for established customers\nFor invoicing queries, contact accounts@smartplast.com."
+            ]
+        },
+        {
+            "tag": "working_hours",
+            "patterns": [
+                "working hours", "opening hours", "business hours", "when are you open",
+                "office hours", "available", "operation hours", "contact hours",
+                "are you open on sunday", "what time do you close", "is the factory open today",
+                "when can I call you"
+            ],
+            "responses": [
+                "Our business hours are:\n  - Monday to Friday: 8:00 AM - 6:00 PM\n  - Saturday: 9:00 AM - 1:00 PM\n  - Sunday: Closed\nThis chatbot is available 24/7 for your convenience!"
+            ]
+        },
+        {
+            "tag": "about_company",
+            "patterns": [
+                "about", "who are you", "company info", "tell me about",
+                "company details", "history", "about smartplast", "your company",
+                "where are you located", "how long have you been in business", "who owns smartplast",
+                "what is your mission"
+            ],
+            "responses": [
+                "SmartPlast Manufacturing was founded in 2005. We are a leading producer of plastic packaging solutions, serving over 500 clients across 12 countries. Our ISO 9001:2015 certified factory produces over 50 million units per month."
+            ]
+        },
+        {
+            "tag": "sustainability",
+            "patterns": [
+                "sustainability", "green", "environment", "recycling", "carbon footprint",
+                "sustainable", "eco", "environmental policy", "recycle",
+                "are you destroying the planet", "is this bad for the ocean", "do you use recycled plastic",
+                "how green is your company", "zero waste"
+            ],
+            "responses": [
+                "Sustainability is core to our mission:\n  - 100% of our PET products are recyclable\n  - We use 30% post-consumer recycled content\n  - Our factory runs on 60% renewable energy\n  - Zero-waste-to-landfill certified since 2020"
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "help", "what can you do", "capabilities", "features", "options",
+                "what do you know", "how can you help me", "what are you",
+                "can you help me", "assist me", "what is your purpose"
+            ],
+            "responses": [
+                "I am an AI assistant. I can help you with:\n- Products & Pricing\n- Order Tracking & Delivery\n- Custom Orders & Materials\n- Filing a Complaint\nJust ask me a question!"
+            ]
+        }
+    ]
+}

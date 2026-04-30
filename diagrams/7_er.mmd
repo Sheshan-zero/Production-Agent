@@ -1,0 +1,27 @@
+erDiagram
+    conversation_log {
+        INTEGER id PK
+        TEXT session_id
+        TEXT user_input
+        TEXT bot_response
+        TEXT intent_tag FK
+        REAL confidence
+        TEXT sentiment
+        TEXT timestamp
+    }
+    
+    feedback {
+        INTEGER id PK
+        INTEGER conversation_id FK
+        INTEGER rating
+        TEXT comment
+        TEXT timestamp
+    }
+    
+    intent_stats {
+        TEXT intent_tag PK
+        INTEGER hit_count
+    }
+
+    conversation_log ||--o{ feedback : "receives"
+    intent_stats ||--o{ conversation_log : "triggered in"

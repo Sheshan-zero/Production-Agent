@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartPlast Support AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="mesh-bg"></div>
+
+    <div class="chat-wrapper">
+        <div class="chat-container">
+            <header class="chat-header">
+                <div class="header-info">
+                    <div class="bot-avatar">
+                        <img src="https://ui-avatars.com/api/?name=SP&background=007AFF&color=fff&rounded=true&size=40" alt="Avatar">
+                        <div class="online-indicator"></div>
+                    </div>
+                    <div class="header-text">
+                        <h1>SmartPlast Support</h1>
+                        <p>Typically replies instantly</p>
+                    </div>
+                </div>
+                <button class="menu-btn" onclick="toggleMenu()" title="Show Stats">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </header>
+
+            <div id="stats-panel" class="stats-panel hidden">
+                <div class="stats-inner">
+                    <h3><i class="fa-solid fa-chart-line"></i> Live Analytics</h3>
+                    <p><strong>Engine:</strong> Custom TF-IDF</p>
+                    <p><strong>Confidence Threshold:</strong> 15%</p>
+                    <p><strong>Status:</strong> Online & Learning</p>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hello! I am the SmartPlast AI Support Assistant. How can I help you today?
+                    </div>
+                    <div class="message-meta">Just now</div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off">
+                    <button id="send-btn" class="send-btn">
+                        <i class="fa-solid fa-arrow-up"></i>
+                    </button>
+                </div>
+                <div class="footer-text">Powered by SmartPlast AI Engine</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
